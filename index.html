@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        div{
+            /* Element Selector  */
+            background-color: red;
+        }
+            /* class selector */
+        .red{
+            background-color: rgb(194, 105, 105);
+        }
+            /* id selector */
+        #green{
+            background-color: rgb(96, 183, 21);
+        }
+         /* child selector */
+        div > p{
+              color: Blue;
+              background-color: pink;
+        }
+          /* descendant selector */
+        div p{
+            color: blue;
+            background-color: brown;
+        }
+          /* universal selector */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* pseudo selector */
+        a:visited{
+            color: rgb(17, 255, 0);
+        }
+
+        a:link{
+            color:green;
+        }
+
+        a:active{
+            background-image: YELLOW;
+        }
+
+     a:hover{
+        background-color: rgb(230, 164, 164);
+     }
+
+     p:first-child{
+        background-color: red;
+     }
+
+
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p>i am an engineer</p>
+        <p>My father is a Doctor</p>
+    </main>
+    
+    <div class="red">
+        i am a noob
+        <article>
+            <p>I am an software engineer</p>
+        </article>
+
+    </div>
+    
+    <div id="green">
+        i am another noob Aish
+    </div>
+    
+    <a href="https://www.google.com">Go to google</a>
+    <br>
+    <a href="https://www.facebook.com">Go to facebook</a>
+
+
+
+</body>
+</html>
